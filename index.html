@@ -18,6 +18,13 @@
     <!-- Template JS Files -->
     <script src="js/modernizr.custom.js"></script>
 
+<style>
+/* MARCAÇÃO TEMPORÁRIA 16/12/2026: itens de template/matriz que serão removidos */
+.matriz-sair{position:relative!important;outline:5px solid #00e676!important;outline-offset:-5px}
+.matriz-sair::after{content:"MATRIZ — VAI SAIR";position:absolute;top:0;left:0;background:#00c853;color:#000;font-weight:700;font-size:12px;line-height:1;padding:5px 8px;z-index:999;letter-spacing:.5px}
+.matriz-sair-panel{position:relative;outline:5px solid #00e676!important;outline-offset:-5px}
+.matriz-sair-panel::before{content:"MATRIZ / TEMPLATE — ESTE ITEM VAI SAIR";display:block;background:#00c853;color:#000;font-weight:700;text-align:center;padding:8px;font-size:14px;letter-spacing:.5px}
+</style>
 </head>
 
 <body class="dark">
@@ -521,7 +528,7 @@
                             </div>
                             <!-- Project Ends -->
                             <!-- Project Starts -->
-                            <div class="col s12 m6 l3 xl3" data-panel="panel-6">
+                            <div class="col s12 m6 l3 xl3 matriz-sair" data-panel="panel-6">
                                 <a href="#">
 									<img class="responsive-img" src="images/projects/project-6.jpg" alt="Project" />
 									<div class="valign-wrapper"><span class="font-weight-400 uppercase">Image Project</span></div>
@@ -530,7 +537,7 @@
                             <!-- Project Ends -->
                             
                             <!-- Project Starts -->
-                            <div class="col s12 m6 l3 xl3" data-panel="panel-1">
+                            <div class="col s12 m6 l3 xl3 matriz-sair" data-panel="panel-1">
                                 <a href="#">
                                     <img class="responsive-img" src="images/projects/project-a.jpg" alt="Project" />
                                     <div class="valign-wrapper"><span class="font-weight-400 uppercase">Image Project</span></div>
@@ -538,7 +545,7 @@
                             </div>
                             <!-- Project Ends -->
                             <!-- Project Starts -->
-                            <div class="col s12 m6 l3 xl3" data-panel="panel-3">
+                            <div class="col s12 m6 l3 xl3 matriz-sair" data-panel="panel-3">
                                 <a href="#">
                                     <img class="responsive-img" src="images/projects/project-3.jpg" alt="Project" />
                                     <div class="valign-wrapper"><span class="font-weight-400 uppercase">Youtube Video</span></div>
@@ -546,15 +553,15 @@
                             </div>
                             <!-- Project Ends -->
                             <!-- Project Starts -->
-                            <!-- <div class="col s12 m6 l3 xl3" data-panel="panel-4">
+                            <div class="col s12 m6 l3 xl3 matriz-sair" data-panel="panel-4">
                                 <a href="#">
                                     <img class="responsive-img" src="images/projects/project-4.jpg" alt="Project" />
                                     <div class="valign-wrapper"><span class="font-weight-400 uppercase">Local Video</span></div>
                                 </a>
-                            </div> -->
+                            </div>
                             <!-- Project Ends -->
                             <!-- Project Starts -->
-                            <div class="col s12 m6 l3 xl3" data-panel="panel-2">
+                            <div class="col s12 m6 l3 xl3 matriz-sair" data-panel="panel-2">
                                 <a href="#">
                                     <img class="responsive-img" src="images/projects/project-b.jpg" alt="Project" />
                                     <div class="valign-wrapper"><span class="font-weight-400 uppercase">Slider Project</span></div>
@@ -1026,7 +1033,7 @@
                 </div>
                 <!-- Project Ends -->
 				<!-- Project Starts -->
-                <div data-panel="panel-3">
+                <div class="matriz-sair-panel" data-panel="panel-3">
                     <div class="row">
                         <!-- Project Main Content Starts -->
                         <div class="col s12 l6 xl6">
@@ -1052,7 +1059,7 @@
                 </div>
                 <!-- Project Ends -->
                 <!-- Project Starts -->
-                <div data-panel="panel-4">
+                <div class="matriz-sair-panel" data-panel="panel-4">
                     <div class="row">
                         <!-- Project Main Content Starts -->
                         <div class="col s12 l6 xl6">
